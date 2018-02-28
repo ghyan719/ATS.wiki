@@ -1,0 +1,34 @@
+Polyethylene glycol	 	 
+Polyvinylptrrolodone	 	 
+Sodium borohydride	 	 
+Xylene	 	 
+Silver nitrate	 	 
+Glycerol	 	 
+Tolylene-2,4-diisocyanate	 	W610798
+Triethanolamine	 	A040232
+Glucose	 	G116300
+环己烷	cyclohexane	
+Graphite powder	石墨粉	
+H2SO4	硫酸	
+HCl	盐酸	
+Cellulose	纤维素	
+钼酸铵		
+ZnO	氧化锌	
+硫化钠	Sodium sulfide solution	
+氨水	Ammonia solution	
+Methanol	甲醇	
+氢氧化钠	NaOH	
+四乙氧基硅烷	TEOS	Tetraethyl orthosilicate
+CTAC	Hexadecyl trimethyl ammonium chloride	
+Tungstic acid	钨酸	
+EG	Ethylene glycol	乙二醇
+Hexyl alcohol	己醇	
+L-抗坏血酸	L-Ascorbic acid	C6H8O6
+Ethyl alcohol (absolute)	乙醇	C2H5OH
+二水合钼酸钠	Sodium molybdate dihydrate	
+Thioacetamide	硫代乙酰胺	
+CTAB	Hexadecyl trimethyl ammonium bromide	
+Triton X-100		
+Ammonium fluoride	氟化铵	
+二水合钨酸钠	Sodium tungstate dihydrate	Na2WO4
+氯铂酸钾	Potassium chloroplatinate	K2PtCl6
